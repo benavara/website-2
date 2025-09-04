@@ -1,0 +1,75 @@
+.bg {
+    background-color: #0C0521;
+}
+
+.nav-image {
+    height: 36px;
+}
+
+#nav-item-1 {
+    font-family: "Roboto";
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+#nav-item-2 {
+    font-family: "Roboto";
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+#nav-item-3 {
+    font-family: "Roboto";
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+#nav-item-4 {
+    font-family: "Roboto";
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+#nav-item-5 {
+    font-family: "Roboto";
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.Navbar-and-Banner-Section {
+    font-family: "Roboto";
+    height: 480px;
+    background-image: url('https://assets.ccbp.in/frontend/responsive-website/landing-section-bg.png');
+    background-size: cover;
+}
+
+.main-heading {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 34px;
+}
+
+.highlighted-text {
+    color: #FFDDA9;
+}
+
+.description {
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.button {
+    background-color: #FFDDA9;
+    border-radius: 20px;
+    border-width: 0px;
+    height: 46px;
+    width: 180px;
+    font-size: 14.5px;
+    color: black;
+    font-weight: bold;
+}
